@@ -1,3 +1,5 @@
+
+
 # workbuddy-buddy
 
 A tiny desktop pet that shows your **WorkBuddy** agent's live status at a glance —
@@ -83,7 +85,7 @@ Rust, Python, or a source checkout.
 
 ```sh
 git clone https://github.com/FlashFamily/workbuddy-buddy && cd workbuddy-buddy
-cargo test                      # state logic
+cargo test -p wb-buddy-core -p wb-buddy-watch # state logic
 npm test --prefix integrations/workbuddy-plugin
 
 # Run from source — pick one:
